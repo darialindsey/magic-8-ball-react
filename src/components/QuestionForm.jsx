@@ -1,0 +1,7 @@
+//user types a question into the box
+//question is SET to question that was input
+//user clicks "shake"
+//QuestionForm "calls" onClick? with the current question
+//Answer is displayed
+//Question input doesn't stay in box, box is reset
+//Input is joined with answer and added to history
