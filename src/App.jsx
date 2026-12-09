@@ -10,9 +10,9 @@ import './App.css'
 //current message or answer: check that it is least 8 characters long
 //function handleShake checks if question is empty, if so prompts user to ask a question
 //shakeCount should increase with each click, shakeCount + 1 or shakeCount++
-//history should consist of joining question + answer and adding them to history list, keeping 5 most recent Q/A's
-//message:
-//current answer:
+//history return should consist of joining question + answer and adding them to history list, keeping 5 most recent Q/A's
+//message return: does message change after click?
+//current answer return: connect to answers array
 function App() {
   const [count, setCount] = useState(0)
 
