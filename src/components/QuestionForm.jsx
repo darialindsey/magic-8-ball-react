@@ -12,15 +12,18 @@
 import useState from 'react';
 
 export default function QuestionForm() {
-    const [] = useState();
+    const [questionAsked, setQuestionAsked] = useState();
     function handleClick() {
     //nested handleClick function inside of QuestionForm
     }
     return (
         <div>
-            <p>Ask a yes or no question:</p> //may need question form instead 
+            <label for="question">Ask a yes or no question</label> //may need question form instead
+            <input id="question" type="text" value="{question}"  />
+            //event change
             <button></button> //button should be on QuestionForm
-            <p>{answer}</p> //should display 8-ball answer 
+            <p>{}</p> //should display 8-ball answer 
+            
         </div>
     )
 }
