@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './App.css'
 //App: the parent, holds all of game state
 //imports: useState, four child components, function
+//import ShakeCounter, Answer, History, QuestionForm
 //components can be determined by deciphering which pieces have their own clear roles: App, Answer, QuestionForm, ShakeCounter, History
 //states: 
 // shakeCount starts at 0;
@@ -14,12 +15,13 @@ import './App.css'
 //history return should consist of joining question + answer and adding them to history list, keeping 5 most recent Q/A's
 //message return: does message change after click?
 //current answer return: connect to answers array
+
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
 
   return (
     <>
-    <h1>Magic 8-Ball</h1>
+    <h1>Magic 8-Ball React Game</h1>
     </>
 
 export default App
