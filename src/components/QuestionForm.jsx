@@ -9,7 +9,12 @@
 //Answer is displayed
 //Question input doesn't stay in box, box is reset
 //Input is joined with answer and added to history
+//import useState from 'react';
+
 export default function QuestionForm() {
+    function handleClick() {
+    //nested handleClick function inside of QuestionForm
+    }
     return (
         <div></div>
     )
