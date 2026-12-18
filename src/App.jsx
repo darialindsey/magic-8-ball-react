@@ -33,8 +33,7 @@ export default function App() {
     <Answer answer={currentAnswer}> </Answer> //render Answer, pass prop
     <QuestionForm></QuestionForm> //render QuestionForm, onClick, message
     <ShakeCounter count = {shakeCount}> </ShakeCounter> //render ShakeCounter, pass prop
-    <button> type="button"
-      // on click, set count + 1 </button>
+    
     </main>
     
   );
