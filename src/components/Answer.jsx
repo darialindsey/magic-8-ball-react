@@ -28,6 +28,9 @@ const answers = [
     "Abso-special-lutely!"
 ]
 export default function Answer() {
+    //function to get random answer from answers array
+    //catch if question was input or "asked"
+    
     return (
         <div></div>
     )

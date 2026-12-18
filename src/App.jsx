@@ -24,13 +24,13 @@ export default function App() {
 
   return (
     //return H1, ShakeCounter, Answer
-    <>
+    <main>
     <h1>Magic 8-Ball React Game</h1>
     
     <button>
       type="button"
       // on click, set count + 1 
     </button>
-    </>
-
-export default App
+    </main>
+  );
+}
