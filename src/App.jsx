@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import './App.css'
+import './ShakeCounter.jsx'
 //App: the parent, holds all of game state
 //imports: useState, four child components, function
 //import ShakeCounter, Answer, History, QuestionForm
@@ -22,6 +23,10 @@ function App() {
   return (
     <>
     <h1>Magic 8-Ball React Game</h1>
+    <button>
+      type="button"
+      // on click, set count + 1 
+    </button>
     </>
 
 export default App
