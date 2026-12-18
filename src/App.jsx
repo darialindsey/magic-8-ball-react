@@ -25,15 +25,14 @@ export default function App() {
 
   return (
     //return H1, ShakeCounter, Answer
+    <div>
     <main>
     <h1>Magic 8-Ball</h1>
     <h2>React Game</h2>
-
-    <ShakeCounter = {}>
-    <button>
-      type="button"
-      // on click, set count + 1 
-    </button>
+    <ShakeCounter count = {shakeCount}> render ShakeCounter, pass prop
+    <button> type="button"
+      // on click, set count + 1 </button>
     </main>
+    </div>
   );
 }
