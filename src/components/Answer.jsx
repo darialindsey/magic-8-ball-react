@@ -27,11 +27,9 @@ const answers = [
     "Yes, if you like pina coladas.",
     "Abso-special-lutely!"
 ]
-export default function Answer() {
+export default function getRandomAnswer() {
     //function to get random answer from answers array
     //catch if question was input or "asked"
-    
-    return (
-        <div></div>
-    )
+    const randomIndex = Math.floor(Math.random());
+    return randomIndex; //from answers array
 }

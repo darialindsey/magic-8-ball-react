@@ -21,7 +21,7 @@ import Answer from './components/Answer.jsx';
 
 export default function App() {
   const [count, setCount] = useState(0); //ShakeCount starts at zero, updates on click
-  const [currentAnswer, setCurrentAnswer] = useState(); //allows 8-ball answer to update, check if Answer is a reserved term
+  const [currentAnswer, setCurrentAnswer] = useState(8); //initial value 8, allows 8-ball answer to update, check if Answer is a reserved term
 
   return (
     //return H1, ShakeCounter, Answer
