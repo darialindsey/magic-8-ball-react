@@ -1,3 +1,5 @@
+//child
+//child shows Answer text
 //answers = a list of possisble answer strings
 //function getRandomAnswer
 //the function picks a random index from zero to (multipled to get full string/array length)

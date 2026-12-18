@@ -8,7 +8,8 @@ import './App.css'
 //history starts at 0 or none;
 //message starting message "Ask a question to begin"
 //current message or answer: check that it is least 8 characters long
-//function handleShake checks if question is empty, if so prompts user to ask a question
+//function handleShake recieves question from child, checks if question is empty, if so prompts user to ask a question
+//draws Answer, QuestionForm, ShakeCounter
 //shakeCount should increase with each click, shakeCount + 1 or shakeCount++
 //history return should consist of joining question + answer and adding them to history list, keeping 5 most recent Q/A's
 //message return: does message change after click?
