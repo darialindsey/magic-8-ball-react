@@ -1,8 +1,8 @@
-import { useState } from 'react'
-import './App.css' //check syntax
+import { useState } from 'react';
 import ShakeCounter from './components/ShakeCounter.jsx';
 import Answer from './components/Answer.jsx';
 import QuestionForm from './components/QuestionForm.jsx';
+import { getRandomAnswer } from "./answers";
 //App: the parent, holds all of game state
 //imports: useState, four child components, function
 //import ShakeCounter, Answer, History, QuestionForm
@@ -23,6 +23,17 @@ import QuestionForm from './components/QuestionForm.jsx';
 export default function App() {
   const [count, setCount] = useState(0); //ShakeCount starts at zero, updates on click
   const [currentAnswer, setCurrentAnswer] = useState(8); //initial value 8, allows 8-ball answer to update, check if Answer is a reserved term
+  const [] = useState("");
+//handleClick function needed here?
+  function handleShake() {
+    //if length of input === 0
+    //set a message("Please ask a question first.");
+    //return;
+    //OR if input does not end with "?"
+    //set the message ("End your question with a question mark")
+    return;
+  }
+
 
   return (
     //return H1, ShakeCounter, Answer
@@ -30,9 +41,9 @@ export default function App() {
     <main>
     <h1>Magic 8-Ball</h1>
     <h2>React Game</h2>
-    <Answer answer={currentAnswer}> </Answer> //render Answer, pass prop
-    <QuestionForm></QuestionForm> //render QuestionForm, onClick, message
-    <ShakeCounter count = {shakeCount}> </ShakeCounter> //render ShakeCounter, pass prop
+    <Answer answer={currentAnswer} /> //render Answer, pass prop
+    <QuestionForm onShake={handleShake} message={} /> //render QuestionForm, onClick, message
+    <ShakeCounter count = {shakeCount} /> //render ShakeCounter, pass prop
     
     </main>
     
