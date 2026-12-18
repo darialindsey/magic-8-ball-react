@@ -9,13 +9,13 @@
 //Answer is displayed
 //Question input doesn't stay in box, box is reset
 //Input is joined with answer and added to history
-import useState from 'react';
+import {useState} from 'react';
 
-export default function QuestionForm(onClick, message) {
-    const [questionAsked, setQuestionAsked] = useState();
-    function handleClick(questionAsked) {
+export default function QuestionForm({onShake, message}) { //change to onShake, destructured 
+    const [questionAsked, setQuestionAsked] = useState(""); //initial value has no question
+    function handleShake(questionAsked) { //changed to handleShake 
     //nested handleClick function inside of QuestionForm sends question up, then clears box
-        onClick(); //upon "shake" of magic 8-ball, use onShake instead?
+        onShake(); //upon "shake" of magic 8-ball, use onShake instead?
         setQuestionAsked(""); //set question box back to ""
     }
     return (
