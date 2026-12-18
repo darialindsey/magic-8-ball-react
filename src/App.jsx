@@ -29,7 +29,7 @@ export default function App() {
     <main>
     <h1>Magic 8-Ball</h1>
     <h2>React Game</h2>
-    <Answer answer={currentAnswer}> </Answer> render Answer, pass prop
+    <Answer answer={currentAnswer}> </Answer> //render Answer, pass prop
     <ShakeCounter count = {shakeCount}> </ShakeCounter> //render ShakeCounter, pass prop
     <button> type="button"
       // on click, set count + 1 </button>

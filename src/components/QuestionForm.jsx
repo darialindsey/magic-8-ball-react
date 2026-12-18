@@ -9,13 +9,18 @@
 //Answer is displayed
 //Question input doesn't stay in box, box is reset
 //Input is joined with answer and added to history
-//import useState from 'react';
+import useState from 'react';
 
 export default function QuestionForm() {
+    const [] = useState();
     function handleClick() {
     //nested handleClick function inside of QuestionForm
     }
     return (
-        <div></div>
+        <div>
+            <p>Ask a yes or no question:</p> //may need question form instead 
+            <button></button> //button should be on QuestionForm
+            <p>{answer}</p> //should display 8-ball answer 
+        </div>
     )
 }
