@@ -13,18 +13,19 @@ import {useState} from 'react';
 
 export default function QuestionForm({onShake, message}) { //change to onShake, destructured 
     const [questionAsked, setQuestionAsked] = useState(""); //initial value has no question
-    function handleShake(questionAsked) { //changed to handleShake 
+    function handleShake() { //changed to handleShake 
     //nested handleClick function inside of QuestionForm sends question up, then clears box
-        onShake(); //upon "shake" of magic 8-ball, use onShake instead?
+        onShake(questionAsked); //upon "shake" of magic 8-ball, sends question up to App, use onShake instead?
         setQuestionAsked(""); //set question box back to ""
     }
     return (
         <div>
-            <label for="questionAsked">Ask a yes or no question</label> //may need question form instead
-            <input id="questionAsked" type="text" value="{questionAsked}"  />
+            <label htmlFor="questionAsked">Ask a yes or no question</label> //may need question form instead, added htmlFor, required in jsx
+            <input id="questionAsked" type="text" value="{questionAsked}" onChange={(event) => setQuestionAsked()}
+             />
             //event change
-            <button></button> //button should be on QuestionForm
-            <p>{message}</p> //should display 8-ball answer 
+            <button type="button"></button> //button should be on QuestionForm
+            <p>{message}</p> //should display 8-ball "message" Please ask a question first 
             
         </div>
     );
