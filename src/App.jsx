@@ -13,20 +13,23 @@ import Answer from './components/Answer.jsx';
 //current message or answer: check that it is least 8 characters long
 //function handleShake recieves question from child, checks if question is empty, if so prompts user to ask a question
 //draws Answer, QuestionForm, ShakeCounter
+//render counter, pass prop inside returned div
 //shakeCount should increase with each click, shakeCount + 1 or shakeCount++
 //history return should consist of joining question + answer and adding them to history list, keeping 5 most recent Q/A's
 //message return: does message change after click?
 //current answer return: connect to answers array
 
 export default function App() {
-  const [count, setCount] = useState(0); //shakeCount starts at zero, updates on click
+  const [count, setCount] = useState(0); //ShakeCount starts at zero, updates on click
   const [currentAnswer, setCurrentAnswer] = useState(); //allows 8-ball answer to update, check if Answer is a reserved term
 
   return (
     //return H1, ShakeCounter, Answer
     <main>
-    <h1>Magic 8-Ball React Game</h1>
-    
+    <h1>Magic 8-Ball</h1>
+    <h2>React Game</h2>
+
+    <ShakeCounter = {}>
     <button>
       type="button"
       // on click, set count + 1 

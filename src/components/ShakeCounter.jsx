@@ -5,7 +5,7 @@
 export default function ShakeCounter () {
     return (
         <div>
-            <p></p>
+            <p>ShakeCounter</p>
         </div>
     );
 }
