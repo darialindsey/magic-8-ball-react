@@ -1,3 +1,6 @@
 //style ShakeCounter
 //style 8-ball
 //style 8-ball display
+.shake-counter {
+    font-size: 3rem; 
+}
