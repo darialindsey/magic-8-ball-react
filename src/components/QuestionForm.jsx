@@ -11,10 +11,12 @@
 //Input is joined with answer and added to history
 import useState from 'react';
 
-export default function QuestionForm() {
+export default function QuestionForm(onClick, message) {
     const [questionAsked, setQuestionAsked] = useState();
     function handleClick() {
-    //nested handleClick function inside of QuestionForm
+    //nested handleClick function inside of QuestionForm sends question up, then clears box
+        onClick(); //upon "shake" of magic 8-ball, use onShake instead?
+        setQuestionAsked(""); //set question box back to ""
     }
     return (
         <div>
@@ -22,8 +24,8 @@ export default function QuestionForm() {
             <input id="question" type="text" value="{question}"  />
             //event change
             <button></button> //button should be on QuestionForm
-            <p>{}</p> //should display 8-ball answer 
+            <p>{message}</p> //should display 8-ball answer 
             
         </div>
-    )
+    );
 }

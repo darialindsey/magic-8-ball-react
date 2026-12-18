@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './App.css' //check syntax
 import ShakeCounter from './components/ShakeCounter.jsx';
 import Answer from './components/Answer.jsx';
+import QuestionForm from './components/QuestionForm.jsx';
 //App: the parent, holds all of game state
 //imports: useState, four child components, function
 //import ShakeCounter, Answer, History, QuestionForm
@@ -30,6 +31,7 @@ export default function App() {
     <h1>Magic 8-Ball</h1>
     <h2>React Game</h2>
     <Answer answer={currentAnswer}> </Answer> //render Answer, pass prop
+    <QuestionForm></QuestionForm> //render QuestionForm, onClick, message
     <ShakeCounter count = {shakeCount}> </ShakeCounter> //render ShakeCounter, pass prop
     <button> type="button"
       // on click, set count + 1 </button>
