@@ -1,0 +1,16 @@
+//child
+//question text flows up to App via function
+//answer and count flow down via props 
+//user types a question into the box
+//question is SET to question that was input
+//user clicks "shake"
+//QuestionForm "calls" onClick? with the current question
+//props: onClick function, message
+//Answer is displayed
+//Question input doesn't stay in box, box is reset
+//Input is joined with answer and added to history
+export default function QuestionForm() {
+    return (
+        <div></div>
+    )
+}

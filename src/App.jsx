@@ -1,122 +1,39 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import './App.css' //check syntax
+import ShakeCounter from './components/ShakeCounter.jsx';
+import Answer from './components/Answer.jsx';
+//App: the parent, holds all of game state
+//imports: useState, four child components, function
+//import ShakeCounter, Answer, History, QuestionForm
+//components can be determined by deciphering which pieces have their own clear roles: App, Answer, QuestionForm, ShakeCounter, History
+//states: 
+// shakeCount starts at 0;
+//history starts at 0 or none;
+//message starting message "Ask a question to begin"
+//current message or answer: check that it is least 8 characters long
+//function handleShake recieves question from child, checks if question is empty, if so prompts user to ask a question
+//draws Answer, QuestionForm, ShakeCounter
+//render counter, pass prop inside returned div
+//shakeCount should increase with each click, shakeCount + 1 or shakeCount++
+//history return should consist of joining question + answer and adding them to history list, keeping 5 most recent Q/A's
+//message return: does message change after click?
+//current answer return: connect to answers array
 
-function App() {
-  const [count, setCount] = useState(0)
+export default function App() {
+  const [count, setCount] = useState(0); //ShakeCount starts at zero, updates on click
+  const [currentAnswer, setCurrentAnswer] = useState(8); //initial value 8, allows 8-ball answer to update, check if Answer is a reserved term
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    //return H1, ShakeCounter, Answer
+    <main>
+    <h1>Magic 8-Ball</h1>
+    <h2>React Game</h2>
 
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+    <ShakeCounter = {}>
+    <button>
+      type="button"
+      // on click, set count + 1 
+    </button>
+    </main>
+  );
 }
-
-export default App
