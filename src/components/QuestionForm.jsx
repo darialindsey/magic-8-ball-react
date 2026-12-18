@@ -13,15 +13,15 @@ import useState from 'react';
 
 export default function QuestionForm(onClick, message) {
     const [questionAsked, setQuestionAsked] = useState();
-    function handleClick() {
+    function handleClick(questionAsked) {
     //nested handleClick function inside of QuestionForm sends question up, then clears box
         onClick(); //upon "shake" of magic 8-ball, use onShake instead?
         setQuestionAsked(""); //set question box back to ""
     }
     return (
         <div>
-            <label for="question">Ask a yes or no question</label> //may need question form instead
-            <input id="question" type="text" value="{question}"  />
+            <label for="questionAsked">Ask a yes or no question</label> //may need question form instead
+            <input id="questionAsked" type="text" value="{questionAsked}"  />
             //event change
             <button></button> //button should be on QuestionForm
             <p>{message}</p> //should display 8-ball answer 
