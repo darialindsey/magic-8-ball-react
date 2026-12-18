@@ -1,6 +1,7 @@
 import { useState } from 'react'
-import './App.css'
-import './ShakeCounter.jsx'
+import './App.css' //check syntax
+import ShakeCounter from './components/ShakeCounter.jsx';
+import Answer from './components/Answer.jsx';
 //App: the parent, holds all of game state
 //imports: useState, four child components, function
 //import ShakeCounter, Answer, History, QuestionForm
@@ -17,12 +18,15 @@ import './ShakeCounter.jsx'
 //message return: does message change after click?
 //current answer return: connect to answers array
 
-function App() {
-  const [count, setCount] = useState(0);
+export default function App() {
+  const [count, setCount] = useState(0); //shakeCount starts at zero, updates on click
+  const [currentAnswer, setCurrentAnswer] = useState(); //allows 8-ball answer to update, check if Answer is a reserved term
 
   return (
+    //return H1, ShakeCounter, Answer
     <>
     <h1>Magic 8-Ball React Game</h1>
+    
     <button>
       type="button"
       // on click, set count + 1 
