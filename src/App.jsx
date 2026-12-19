@@ -2,7 +2,7 @@ import { useState } from 'react';
 import ShakeCounter from './components/ShakeCounter.jsx';
 import Answer from './components/Answer.jsx';
 import QuestionForm from './components/QuestionForm.jsx';
-import { getRandomAnswer } from "./answers";
+import { getRandomAnswer } from './components/Answer.jsx./answers';
 //App: the parent, holds all of game state
 //imports: useState, four child components, function
 //import ShakeCounter, Answer, History, QuestionForm
@@ -25,22 +25,28 @@ export default function App() {
   const [currentAnswer, setCurrentAnswer] = useState("8"); //initial value 8, allows 8-ball answer to update, check if Answer is a reserved term
   const [message, setMessage] = useState("Ask a question to begin.");
 //handleClick function needed here?
-  function handleShake(question) {
+  function handleShake(questionAsked) {
     //if length of input === 0
     //set a message("Please ask a question first.");
     //return;
     //OR if input does not end with "?"
     //set the message ("End your question with a question mark")
-    const trimmed = .trim();
+    const trimmed = questionAsked.trim();
 
-    if (.length === 0) {
-      setMessage("");
+    if (trimmed.length === 0) {
+      setMessage("Please ask a question first.");
       return;
     }
-    if () {
-      setMessage("");
+    if (!trimmed.endsWith("?")) {
+      setMessage("End your question with a question mark.");
       return;
     }
+
+    setCurrentAnswer(getRandomAnswer());
+    setShakeCount(shakeCount + 1);
+    setMessage("The ball has spoken.");
+  }
+
 
   return (
     //return H1, ShakeCounter, Answer
@@ -50,7 +56,7 @@ export default function App() {
     <h2>React Game</h2>
     <Answer answer={currentAnswer} /> //render Answer, pass prop
     <QuestionForm onShake={handleShake} message={message} /> //render QuestionForm, onClick, message
-    <ShakeCounter count = {shakeCount} /> //render ShakeCounter, pass prop
+    <ShakeCounter count={shakeCount} /> //render ShakeCounter, pass prop
     
     </main>
     
