@@ -21,11 +21,12 @@ export default function QuestionForm({onShake, message}) { //change to onShake, 
     //may need question form instead, added htmlFor, required in jsx
     //button should be on QuestionForm
     //should display 8-ball "message" Please ask a question first 
+    //event change
     return (
         <div>
             <label htmlFor="questionAsked">Ask a yes or no question</label> 
             <input id="questionAsked" type="text" value={questionAsked} onChange={(event) => setQuestionAsked(event.target.value)}/>
-            //event change
+            
             <button type="button" onClick={handleShake}>Shake</button> 
             <p>{message}</p> 
             
