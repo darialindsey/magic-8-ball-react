@@ -22,18 +22,25 @@ import { getRandomAnswer } from "./answers";
 
 export default function App() {
   const [count, setCount] = useState(0); //ShakeCount starts at zero, updates on click
-  const [currentAnswer, setCurrentAnswer] = useState(8); //initial value 8, allows 8-ball answer to update, check if Answer is a reserved term
-  const [] = useState("");
+  const [currentAnswer, setCurrentAnswer] = useState("8"); //initial value 8, allows 8-ball answer to update, check if Answer is a reserved term
+  const [message, setMessage] = useState("Ask a question to begin.");
 //handleClick function needed here?
-  function handleShake() {
+  function handleShake(question) {
     //if length of input === 0
     //set a message("Please ask a question first.");
     //return;
     //OR if input does not end with "?"
     //set the message ("End your question with a question mark")
-    return;
-  }
+    const trimmed = .trim();
 
+    if (.length === 0) {
+      setMessage("");
+      return;
+    }
+    if () {
+      setMessage("");
+      return;
+    }
 
   return (
     //return H1, ShakeCounter, Answer
@@ -42,7 +49,7 @@ export default function App() {
     <h1>Magic 8-Ball</h1>
     <h2>React Game</h2>
     <Answer answer={currentAnswer} /> //render Answer, pass prop
-    <QuestionForm onShake={handleShake} message={} /> //render QuestionForm, onClick, message
+    <QuestionForm onShake={handleShake} message={message} /> //render QuestionForm, onClick, message
     <ShakeCounter count = {shakeCount} /> //render ShakeCounter, pass prop
     
     </main>
