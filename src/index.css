@@ -15,3 +15,12 @@ body {
     color: var(--ink-berry);
     font-family: system-ui, -apple-system, sans-serif;
 }
+app {
+    width: min(92vw, 420px);
+    padding: 2rem 1.5rem;
+    border-radius: 28px;
+    background: var(--accent-rose);
+    border: 2px solid #f7bfd4;
+    box-shadow: 0 14px;
+    text-align: center;
+}
