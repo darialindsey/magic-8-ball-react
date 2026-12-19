@@ -2,7 +2,7 @@ import { useState } from 'react';
 import ShakeCounter from './components/ShakeCounter.jsx';
 import Answer from './components/Answer.jsx';
 import QuestionForm from './components/QuestionForm.jsx';
-import { getRandomAnswer } from './components/Answer.jsx./answers';
+import { getRandomAnswer } from "./answers";
 //App: the parent, holds all of game state
 //imports: useState, four child components, function
 //import ShakeCounter, Answer, History, QuestionForm
