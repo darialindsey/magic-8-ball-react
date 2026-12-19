@@ -13,7 +13,7 @@ A simple, interactive Magic 8-Ball web app built with React and Vite. Users can 
 ## Magic 8-Ball Screenshot
 ![Magic 8-Ball](.magic-8-ball-react/8-ball.png)
 
-## How to rrun locally:
+## How to run locally:
 - git clone [https://github.com/darialindsey/magic-8-ball-react.git]
 - navigate into project folder
 - install dependencies: npm install

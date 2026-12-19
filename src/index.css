@@ -1,0 +1,17 @@
+:root {
+    --bg-blush: #fff5f8;
+    --card-pink: #ffe4ee;
+    --ink-berry: #4a2035;
+    --accent-rose: #e86f9c;
+    --accent-rose-hover: #d45686;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(160deg, var(--bg-blush), #fce7f0);
+    color: var(--ink-berry);
+    font-family: system-ui, -apple-system, sans-serif;
+}

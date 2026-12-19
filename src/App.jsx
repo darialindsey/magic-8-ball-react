@@ -22,7 +22,7 @@ import { getRandomAnswer } from "./answers";
 
 export default function App() {
   const [shakeCount, setShakeCount] = useState(0); //ShakeCount starts at zero, updates on click
-  const [currentAnswer, setCurrentAnswer] = useState("8"); //initial value 8, allows 8-ball answer to update, check if Answer is a reserved term
+  const [currentAnswer, setCurrentAnswer] = useState(""); //initial value 8, allows 8-ball answer to update, check if Answer is a reserved term
   const [message, setMessage] = useState("Ask a question to begin.");
 //handleClick function needed here?
 //if length of input === 0
