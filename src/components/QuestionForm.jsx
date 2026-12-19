@@ -18,13 +18,16 @@ export default function QuestionForm({onShake, message}) { //change to onShake, 
         onShake(questionAsked); //upon "shake" of magic 8-ball, sends question up to App, use onShake instead?
         setQuestionAsked(""); //set question box back to ""
     }
+    //may need question form instead, added htmlFor, required in jsx
+    //button should be on QuestionForm
+    //should display 8-ball "message" Please ask a question first 
     return (
         <div>
-            <label htmlFor="questionAsked">Ask a yes or no question</label> //may need question form instead, added htmlFor, required in jsx
-            <input id="questionAsked" type="text" value="{questionAsked}" onChange={(event) => setQuestionAsked(event.target.value)}/>
+            <label htmlFor="questionAsked">Ask a yes or no question</label> 
+            <input id="questionAsked" type="text" value={questionAsked} onChange={(event) => setQuestionAsked(event.target.value)}/>
             //event change
-            <button type="button" onShake={handleShake}>Shake</button> //button should be on QuestionForm
-            <p>{message}</p> //should display 8-ball "message" Please ask a question first 
+            <button type="button" onClick={handleShake}>Shake</button> 
+            <p>{message}</p> 
             
         </div>
     );
